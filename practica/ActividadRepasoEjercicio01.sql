@@ -130,6 +130,8 @@ insert into Stock (NumeroArticulo, Fecha, cantidad) values
 (9, '2025-09-27', 8),
 (10, '2025-09-27', 60);
 
+select Descripcion from Articulo
+
 
 --1. Hallar el código (nroProv) de los proveedores que
 --proveen el artículo a146. 
